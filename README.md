@@ -33,8 +33,9 @@ What drives my work:
 <td valign="top" width="50%">
 
 **🔭 Right now**
-- Shipping **ForgeNova** (installers for Windows, macOS, Linux)
+- Shipping **ForgeNova** (installers for Windows and Linux, macOS build in progress)
 - Building **My Safe Place** (Rust / Axum + TypeScript)
+- Maintaining **You Decide**, an open-source Claude Code plugin
 - Private R&D on AI safety and scientific simulation
 
 </td>
@@ -105,7 +106,7 @@ What drives my work:
 <td align="center"><b>72</b><br/><sub>Slint UI files</sub></td>
 <td align="center"><b>1,128</b><br/><sub>automated tests passing</sub></td>
 <td align="center"><b>5</b><br/><sub>compiled binaries</sub></td>
-<td align="center"><b>3</b><br/><sub>platforms (Win · macOS · Linux)</sub></td>
+<td align="center"><b>2</b><br/><sub>platforms shipped (Win · Linux) · macOS in progress</sub></td>
 </tr>
 </table>
 
@@ -172,6 +173,31 @@ println!("{} cookies · {} security issues", result.cookies.len(), analysis.secu
 
 ---
 
+## 🧭 You Decide — a human-gated development method for Claude Code
+
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](https://github.com/guillaume-piron-dev/you-decide/blob/main/LICENSE)
+![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-7C3AED?style=flat-square)
+
+An open-source **Claude Code plugin** that pushes automation as far as it can go while keeping every strategic decision with a human. Claude researches, plans, writes the tests first, implements and gets reviewed by an independent agent; the developer chooses the architecture, the dependencies and anything that cannot be undone.
+
+| Part | What it does |
+|---|---|
+| **10 skills** | `setup`, `session`, `decide`, `story-to-tests`, `review`, `close-step`, `milestone`, `memory`, `log`, `compliance` |
+| **`reviewer` subagent** | Independent review of the diff before each commit |
+| **Guard hooks** | Ask for a "yes" before `git push`, history rewrites and destructive commands; block secrets from being printed or written |
+| **Three levels** | Light, Standard, Strict: from a prototype to regulated work |
+
+```
+/plugin marketplace add guillaume-piron-dev/you-decide
+/plugin install you-decide@you-decide
+```
+
+Extracted from the method I use to build My Safe Place. It sends nothing: no network call, no telemetry.
+
+→ **[Repository](https://github.com/guillaume-piron-dev/you-decide)**
+
+---
+
 ## 🛡️ My Safe Place — digital-rights protection *(in development)*
 
 A platform that helps individuals **exercise their right to be forgotten and their image rights online**: find where personal content appears, document it, and generate the right requests.
@@ -218,7 +244,7 @@ Alongside my products, I run a private research lab exploring AI safety, multimo
 2024 ──── Switch to systems programming: Rust, Python, AI integration
           EPSI Montpellier — software development · Python certification
 2025 ──── Founded Untelec · published ICookForms on crates.io
-2026 ──── ForgeNova completed — native AI IDE, installers for 3 platforms
+2026 ──── ForgeNova completed — native AI IDE, installers for Windows and Linux
           My Safe Place relaunched
 ```
 
@@ -243,8 +269,9 @@ Développeur et designer basé à **Montpellier**, fondateur d'**Untelec**, stud
 
 ### Projets
 
-- **ForgeNova** — IDE natif assisté par IA, en Rust et Slint, sans Electron ni WebView. 940+ fichiers Rust, 1 128 tests automatisés, 5 binaires, installeurs Windows / macOS / Linux, agents IA locaux via MCP et Ollama.
+- **ForgeNova** — IDE natif assisté par IA, en Rust et Slint, sans Electron ni WebView. 940+ fichiers Rust, 1 128 tests automatisés, 5 binaires, installeurs Windows et Linux (macOS en cours), agents IA locaux via MCP et Ollama.
 - **ICookForms** — outil Rust (CLI + bibliothèque) d'audit de cookies et de conformité RGPD / CCPA / LGPD, publié sur crates.io.
+- **You Decide** — plugin open source pour Claude Code : une méthode de développement qui automatise au maximum en laissant chaque décision stratégique à l'humain (10 skills, agent de relecture indépendant, garde-fous avant les commandes risquées). Apache-2.0.
 - **My Safe Place** — plateforme d'aide à l'exercice du droit à l'oubli et du droit à l'image, interface dans toutes les langues officielles de l'UE. En développement.
 - **R&D privée** — sécurité et comportement des IA, pipelines IA multimodaux, simulation scientifique, communication chiffrée. Démonstrations sur demande.
 
