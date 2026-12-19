@@ -284,5 +284,13 @@ Postes de développeur Rust / Python (télétravail ou région de Montpellier), 
 </details>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guillaume-piron-dev/guillaume-piron-dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guillaume-piron-dev/guillaume-piron-dev/output/github-snake.svg" />
+    <img alt="Animation : un serpent parcourt mon graphe de contributions GitHub" src="https://raw.githubusercontent.com/guillaume-piron-dev/guillaume-piron-dev/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:3730A3&height=110&section=footer" />
 </p>
